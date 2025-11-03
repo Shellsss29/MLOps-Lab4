@@ -1,0 +1,30 @@
+artifact_path: file:///Users/shailly/Desktop/NorthEastern/MLOps/MLOps-Lab4/mlruns/994181006483496339/models/m-e33601af8b2e48fc9b4e7c6e905d806f/artifacts
+flavors:
+  python_function:
+    cloudpickle_version: 3.1.2
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.13.9
+    streamable: false
+is_signature_from_type_hint: false
+mlflow_version: 3.5.1
+model_id: m-e33601af8b2e48fc9b4e7c6e905d806f
+model_size_bytes: 3448
+model_uuid: m-e33601af8b2e48fc9b4e7c6e905d806f
+prompts: null
+run_id: 85900d9eb6d94086b445d0b3282049e7
+signature:
+  inputs: '[{"type": "long", "name": "Pregnancies", "required": true}, {"type": "double",
+    "name": "Glucose", "required": true}, {"type": "double", "name": "BloodPressure",
+    "required": true}, {"type": "double", "name": "SkinThickness", "required": true},
+    {"type": "double", "name": "Insulin", "required": true}, {"type": "double", "name":
+    "BMI", "required": true}, {"type": "double", "name": "DiabetesPedigreeFunction",
+    "required": true}, {"type": "long", "name": "Age", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-11-03 20:43:12.985637'

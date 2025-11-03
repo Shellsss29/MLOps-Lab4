@@ -1,0 +1,10 @@
+artifact_location: file:///Users/shailly/Desktop/NorthEastern/MLOps/MLOps-Lab4/mlruns/0/models/m-2b8419fe7c764d7e9c31ddfc97b5eb6d/artifacts
+creation_timestamp: 1762202019163
+experiment_id: '0'
+last_updated_timestamp: 1762202019535
+model_id: m-2b8419fe7c764d7e9c31ddfc97b5eb6d
+model_type: null
+name: logreg_model
+source_run_id: f8ae2b2a8c24429eabbefd8edd5b065c
+status: 2
+status_message: null

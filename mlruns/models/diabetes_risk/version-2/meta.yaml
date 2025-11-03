@@ -1,0 +1,15 @@
+creation_timestamp: 1762202658413
+current_stage: Production
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1762202686783
+model_id: m-c094df4aaeb542cf8190c33970039b22
+name: diabetes_risk
+run_id: 1837ad21fbe74c5ca2ba18b3708bf2ac
+run_link: null
+source: models:/m-c094df4aaeb542cf8190c33970039b22
+status: READY
+status_message: null
+storage_location: file:///Users/shailly/Desktop/NorthEastern/MLOps/MLOps-Lab4/mlruns/994181006483496339/models/m-c094df4aaeb542cf8190c33970039b22/artifacts
+user_id: null
+version: 2

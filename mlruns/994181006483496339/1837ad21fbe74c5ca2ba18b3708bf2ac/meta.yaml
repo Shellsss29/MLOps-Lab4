@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/shailly/Desktop/NorthEastern/MLOps/MLOps-Lab4/mlruns/994181006483496339/1837ad21fbe74c5ca2ba18b3708bf2ac/artifacts
+end_time: 1762202609391
+entry_point_name: ''
+experiment_id: '994181006483496339'
+lifecycle_stage: active
+run_id: 1837ad21fbe74c5ca2ba18b3708bf2ac
+run_name: baseline_logistic_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762202609332
+status: 3
+tags: []
+user_id: shailly
